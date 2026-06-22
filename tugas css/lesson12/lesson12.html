@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<title>Lesson 12</title>
+<style>
+  body { font-family: Arial, sans-serif; padding: 30px; background: #fff; }
+  h2 { margin-top: 50px; border-bottom: 2px solid #333; padding-bottom: 5px; }
+
+  /* 12a */
+  .kotak-12a { display: flex; }
+  .kotak-12a div:first-child { width: 200px; background: lightblue; padding: 10px; }
+  .kotak-12a div:last-child { width: 75px; background: pink; padding: 10px; }
+
+  /* 12b */
+  .kotak-12b { display: flex; }
+  .kotak-12b div:nth-child(1) { width: 50px; background: lightblue; padding: 10px; }
+  .kotak-12b div:nth-child(2) { flex: 1; background: pink; padding: 10px; }
+  .kotak-12b div:nth-child(3) { width: 75px; background: lightblue; padding: 10px; }
+
+  /* 12c */
+  .kotak-12c { display: flex; justify-content: space-between; }
+  .kotak-12c div { background: pink; padding: 10px; }
+
+  /* 12d */
+  .kotak-12d {
+    display: flex;
+    justify-content: space-between;
+    height: 50px;
+    border: 1px solid gray;
+    align-items: center;
+    box-sizing: border-box;
+    padding: 0 10px;
+  }
+  .kotak-12d div { background: pink; padding: 4px 8px; }
+</style>
+</head>
+<body>
+
+<h2>12a.</h2>
+<div class="kotak-12a">
+  <div>200px</div>
+  <div>75px</div>
+</div>
+
+<h2>12b.</h2>
+<div class="kotak-12b">
+  <div>item1</div>
+  <div>item2</div>
+  <div>item3</div>
+</div>
+
+<h2>12c.</h2>
+<div class="kotak-12c">
+  <div>item1</div>
+  <div>item2</div>
+  <div>item3</div>
+  <div>item4</div>
+</div>
+
+<h2>12d.</h2>
+<div class="kotak-12d">
+  <div>item1</div>
+  <div>item2</div>
+</div>
+
+</body>
+</html>

@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<title>Lesson 15</title>
+<style>
+  body { font-family: Arial, sans-serif; margin: 0; padding: 30px; height: 3000px; box-sizing: border-box; }
+  
+
+  /* 15a */
+  .demo-box-15a {
+    position: relative;
+    width: 100%;
+    max-width: 600px;
+    height: 150px;
+    background: white;
+    border: 1px solid #ddd;
+  }
+  .close-btn {
+    position: absolute;
+    top: 12px;
+    right: 12px;
+    width: 28px;
+    height: 28px;
+    background: black;
+    color: white;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 14px;
+  }
+
+  /* 15b */
+  .fixed-box-15b {
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+    width: 320px;
+    height: 180px;
+    background: gray;
+  }
+
+  /* 15c */
+  .close-btn-15c {
+    position: absolute;
+    top: -10px;
+    left: -10px;
+    width: 28px;
+    height: 28px;
+    background: black;
+    color: white;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 14px;
+  }
+
+  /* 15d */
+  .timestamp {
+    position: absolute;
+    bottom: 8px;
+    right: 8px;
+    background: black;
+    color: white;
+    font-size: 12px;
+    padding: 2px 6px;
+    border-radius: 3px;
+  }
+
+  /* 15e/15f */
+  .clothing-card {
+    position: relative;
+    display: inline-block;
+    width: 220px;
+    border: 1px solid #ddd;
+  }
+  .clothing-card img { width: 100%; display: block; }
+  .discount-badge {
+    position: absolute;
+    top: 10px;
+    right: 10px;
+    background: black;
+    color: white;
+    font-size: 12px;
+    padding: 4px 8px;
+  }
+  .add-to-cart-btn {
+    display: block;
+    width: 80%;
+    margin: 10px auto;
+    padding: 8px;
+    border: 1px solid #ccc;
+    background: white;
+    border-radius: 4px;
+  }
+</style>
+</head>
+<body>
+
+<h2>15a.</h2>
+<div class="demo-box-15a">
+  <div class="close-btn">X</div>
+</div>
+
+<h2>15b.</h2>
+<div class="fixed-box-15b"></div>
+
+<h2>15c.</h2>
+<div class="fixed-box-15b" style="position: fixed;">
+  <div class="close-btn-15c">X</div>
+</div>
+
+<h2>15d.</h2>
+<div class="fixed-box-15b" style="position: relative; bottom: auto; right: auto;">
+  <div class="close-btn-15c">X</div>
+  <div class="timestamp">0:29</div>
+</div>
+
+<h2>15e.</h2>
+<div class="clothing-card">
+  <img src="wowo.jpg" alt="clothing">
+  <div class="discount-badge">20% OFF</div>
+</div>
+
+<h2>15f.</h2>
+<div class="clothing-card">
+  <img src="wowo.jpg" alt="clothing">
+  <div class="discount-badge">20% OFF</div>
+  <button class="add-to-cart-btn">Add to Cart</button>
+</div>
+
+</body>
+</html>

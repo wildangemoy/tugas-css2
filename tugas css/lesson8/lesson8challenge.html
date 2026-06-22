@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<title>Lesson 8 - Challenge Exercises</title>
+<style>
+  body { font-family: Arial, sans-serif; padding: 30px; background: #fff; }
+  h2 { margin-top: 50px; border-bottom: 2px solid #333; padding-bottom: 5px; }
+  .row { display: flex; gap: 40px; flex-wrap: wrap; }
+
+  /* 8d */
+  .signup-form {
+    border: 1px solid #ddd;
+    padding: 16px;
+    max-width: 300px;
+  }
+  .name-field {
+    display: inline-block;
+    width: 48%;
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    box-sizing: border-box;
+  }
+  .name-field.right { margin-left: 4%; }
+  .email-field {
+    display: block;
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    box-sizing: border-box;
+    margin-top: 10px;
+  }
+  .signup-btn {
+    display: block;
+    width: 100%;
+    background: rgb(66, 103, 178);
+    color: white;
+    border: none;
+    border-radius: 4px;
+    padding: 12px;
+    font-weight: bold;
+    margin-top: 12px;
+    box-sizing: border-box;
+  }
+
+  /* 8e */
+  .uber-form {
+    border: 1px solid #ddd;
+    padding: 24px;
+    max-width: 400px;
+  }
+  .uber-form h1 { font-size: 26px; margin: 0 0 16px 0; }
+  .uber-field {
+    display: block;
+    width: 100%;
+    padding: 12px;
+    background: #f0f0f0;
+    border: none;
+    border-radius: 4px;
+    box-sizing: border-box;
+    margin-bottom: 8px;
+    color: #888;
+  }
+  .uber-buttons { margin-top: 16px; }
+  .uber-btn-now {
+    display: inline-block;
+    width: 48%;
+    background: black;
+    color: white;
+    border: none;
+    padding: 12px;
+    border-radius: 4px;
+    text-align: center;
+  }
+  .uber-btn-later {
+    display: inline-block;
+    width: 48%;
+    margin-left: 4%;
+    background: #eee;
+    color: black;
+    border: none;
+    padding: 12px;
+    border-radius: 4px;
+    text-align: center;
+  }
+</style>
+</head>
+<body>
+
+<h2>8d.</h2>
+<div class="signup-form">
+  <input class="name-field" type="text" placeholder="First name">
+  <input class="name-field right" type="text" placeholder="First name">
+  <input class="email-field" type="text" placeholder="Email">
+  <button class="signup-btn">Sign Up</button>
+</div>
+
+<h2>8e.</h2>
+<div class="uber-form">
+  <h1>Request a ride now</h1>
+  <input class="uber-field" type="text" placeholder="Enter pickup location">
+  <input class="uber-field" type="text" placeholder="Enter destination">
+  <div class="uber-buttons">
+    <button class="uber-btn-now">Request now</button>
+    <button class="uber-btn-later">Schedule for later</button>
+  </div>
+</div>
+
+</body>
+</html>

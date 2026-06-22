@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Lesson 14</title>
+    <style>
+      body {
+        font-family: Arial, sans-serif;
+        margin: 0;
+        height: 3000px;
+      }
+      .section {
+        padding: 30px;
+      }
+
+      /* 14e */
+      .fb-header {
+        position: fixed;
+        top: 0;
+        left: 0;
+        right: 0;
+        background: white;
+        border-bottom: 1px solid #ddd;
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        padding: 10px 20px;
+        box-sizing: border-box;
+        z-index: 100;
+      }
+      .fb-header .left {
+        display: flex;
+        align-items: center;
+        gap: 10px;
+      }
+      .fb-header img {
+        width: 36px;
+        height: 36px;
+        border-radius: 50%;
+        object-fit: cover;
+      }
+      .fb-header .name {
+        font-weight: bold;
+      }
+      .fb-header .right {
+        display: flex;
+        gap: 8px;
+      }
+      .fb-header .add-friend {
+        background: rgb(66, 103, 178);
+        color: white;
+        border: none;
+        padding: 8px 16px;
+        border-radius: 4px;
+      }
+      .fb-header .message {
+        background: #eee;
+        border: none;
+        padding: 8px 16px;
+        border-radius: 4px;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="section">
+      <h2>14e.</h2>
+      <div class="fb-header">
+        <div class="left">
+          <img src="buto.jpg" alt="Oliver Cat" />
+          <span class="name">Oliver Cat</span>
+        </div>
+        <div class="right">
+          <button class="add-friend">Add Friend</button>
+          <button class="message">Message</button>
+        </div>
+      </div>
+    </div>
+  </body>
+</html>

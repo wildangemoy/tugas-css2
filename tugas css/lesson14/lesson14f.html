@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<title>Lesson 14</title>
+<style>
+  body { font-family: Arial, sans-serif; margin: 0; height: 3000px; }
+  .section { padding: 30px; }
+
+  /* 14f Discord double sidebar */
+  .discord-server-list {
+    position: fixed;
+    top: 0; left: 0;
+    width: 60px;
+    height: 100%;
+    background: #1e1f22;
+    padding-top: 12px;
+    box-sizing: border-box;
+  }
+  .discord-server-list img { width: 40px; height: 40px; border-radius: 50%; display: block; margin: 0 auto 12px auto; object-fit: cover; }
+  .discord-channel-list {
+    position: fixed;
+    top: 0; left: 60px;
+    width: 200px;
+    height: 100%;
+    background: #2b2d31;
+    color: #aaa;
+    padding: 16px;
+    box-sizing: border-box;
+    font-size: 14px;
+  }
+  .discord-channel-list .info { color: white; font-weight: bold; display: flex; justify-content: space-between; margin-bottom: 16px; }
+  .discord-channel-list ul { list-style: none; padding: 0; margin: 0; }
+  .discord-channel-list li { padding: 6px 0; }
+  .discord-channel-list li span { color: #7289da; }
+</style>
+</head>
+<body>
+
+<div class="section">
+  <h2>14f. Discord double sidebar</h2>
+  <p>Sidebar server di kiri dan daftar channel di sebelahnya tetap saat di-scroll.</p>
+</div>
+
+<div class="discord-server-list">
+  <img src="buto.jpg" alt="Server 1">
+  <img src="buto.jpg" alt="Server 2">
+  <img src="buto.jpg" alt="Server 3">
+  <img src="buto.jpg" alt="Server 4">
+</div>
+
+<div class="discord-channel-list">
+  <div class="info">
+    <span>#general</span>
+    <span>Online</span>
+  </div>
+  <ul>
+    <li><span>#welcome</span></li>
+    <li><span>#rules</span></li>
+    <li><span>#announcements</span></li>
+    <li><span>#chat</span></li>
+    <li><span>#media</span></li>
+  </ul>
+</div>
+
+</body>
+</html>

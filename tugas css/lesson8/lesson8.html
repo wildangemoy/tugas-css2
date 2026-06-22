@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<title>Lesson 8</title>
+<style>
+  body { font-family: Arial, sans-serif; padding: 30px; background: #fff; }
+  h2 { margin-top: 50px; border-bottom: 2px solid #333; padding-bottom: 5px; }
+
+  /* 8a */
+  .stacked-box {
+    display: block;
+    width: 200px;
+    padding: 8px 12px;
+    margin-bottom: 8px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+  }
+
+  /* 8b */
+  .survey-card {
+    border: 1px solid #ddd;
+    padding: 16px;
+    max-width: 400px;
+  }
+  .survey-card p {
+    display: inline-block;
+    width: 70%;
+    vertical-align: middle;
+    margin: 0;
+    font-size: 14px;
+  }
+  .survey-buttons {
+    display: inline-block;
+    width: 28%;
+    vertical-align: middle;
+    text-align: right;
+  }
+  .survey-buttons button {
+    padding: 6px 14px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    background: white;
+    margin-left: 4px;
+  }
+
+  /* 8c - Google search form */
+  .google-box {
+    border: 1px solid #ddd;
+    padding: 30px;
+    text-align: center;
+  }
+  .google-box img {
+    width: 200px;
+    margin-bottom: 20px;
+  }
+  .google-search-input {
+    width: 500px;
+    padding: 12px 20px;
+    border: 1px solid #ccc;
+    border-radius: 24px;
+    box-shadow: 0 1px 6px rgba(0,0,0,0.2);
+    font-size: 15px;
+  }
+</style>
+</head>
+<body>
+
+<h2>8a.</h2>
+<input class="stacked-box" type="text" placeholder="Name">
+<input class="stacked-box" type="text" placeholder="Email">
+
+<h2>8b.</h2>
+<div class="survey-card">
+  <p>Thanks for chatting with our customer support. Would you like to take our quick survey?</p>
+  <div class="survey-buttons">
+    <button>Yes</button>
+    <button>No</button>
+  </div>
+</div>
+
+<h2>8c. Google search form</h2>
+<div class="google-box">
+  <img src="https://upload.wikimedia.org/wikipedia/commons/2/2f/Google_2015_logo.svg" alt="Google logo">
+  <br>
+  <input class="google-search-input" type="text" placeholder="Search Google or type a URL">
+</div>
+
+</body>
+</html>

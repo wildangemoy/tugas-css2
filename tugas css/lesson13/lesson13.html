@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<title>Lesson 13 - Nested Flexbox</title>
+<style>
+  body { font-family: Arial, sans-serif; padding: 30px; background: #fff; }
+  h2 { margin-top: 50px; border-bottom: 2px solid #333; padding-bottom: 5px; }
+
+  /* 13a */
+  .flex-13a { display: flex; }
+  .flex-13a .item1 {
+    width: 100px;
+    background: pink;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+  .flex-13a .item2 { width: 200px; height: 60px; background: lightblue; }
+
+  /* 13b */
+  .flex-13b { display: flex; }
+  .flex-13b .item1 {
+    width: 100px;
+    background: pink;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+  }
+  .flex-13b .item2 {
+    width: 200px;
+    background: lightblue;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+  }
+  .flex-13b .row2 { text-align: right; }
+
+  /* 13d */
+  .gmail-box { border: 1px solid #ddd; max-width: 400px; }
+  .gmail-header { padding: 10px 16px; color: gray; font-size: 12px; border-bottom: 1px solid #eee; }
+  .mail-row { display: flex; align-items: flex-start; gap: 10px; padding: 12px 16px; border-bottom: 1px solid #eee; }
+  .mail-row img { width: 36px; height: 36px; border-radius: 50%; object-fit: cover; }
+  .mail-content { flex: 1; }
+  .mail-top { display: flex; justify-content: space-between; }
+  .mail-sender { font-weight: bold; font-size: 14px; }
+  .mail-time { color: gray; font-size: 12px; }
+  .mail-subject { font-weight: bold; font-size: 13px; margin: 2px 0; }
+  .mail-preview { color: gray; font-size: 13px; margin: 0; }
+
+  /* 13f */
+  .tweet-card { border: 1px solid #ddd; max-width: 420px; padding: 12px; }
+  .tweet-top { display: flex; gap: 10px; }
+  .tweet-top img { width: 40px; height: 40px; border-radius: 50%; object-fit: cover; }
+  .tweet-info .name { font-weight: bold; font-size: 14px; }
+  .tweet-info .handle { color: gray; font-size: 13px; }
+  .tweet-text { font-size: 14px; margin: 8px 0; }
+  .link-preview { display: flex; border: 1px solid #eee; border-radius: 6px; overflow: hidden; }
+  .link-preview .thumb { width: 100px; height: 80px; background: #ddd; flex-shrink: 0; }
+  .link-preview .info { padding: 10px; }
+  .link-preview .domain { color: gray; font-size: 12px; }
+  .link-preview .title { font-size: 13px; font-weight: bold; margin-top: 4px; }
+</style>
+</head>
+<body>
+
+<h2>13a.</h2>
+<div class="flex-13a">
+  <div class="item1">item1</div>
+  <div class="item2"></div>
+</div>
+
+<h2>13b.</h2>
+<div class="flex-13b">
+  <div class="item1">item1</div>
+  <div class="item2">
+    <div class="row1">row1</div>
+    <div class="row2">row2</div>
+  </div>
+</div>
+
+<h2>13c, 13d.</h2>
+<div class="gmail-box">
+  <div class="gmail-header">ALL INBOXES</div>
+  <div class="mail-row">
+    <img src="mbg2.jpg" alt="Chewy">
+    <div class="mail-content">
+      <div class="mail-top">
+        <span class="mail-sender">Chewy Promotions</span>
+        <span class="mail-time">4:58 PM</span>
+      </div>
+      <p class="mail-subject">Biggest sales of the year!</p>
+      <p class="mail-preview">Hey there! We're writing to tell you about our...</p>
+    </div>
+  </div>
+</div>
+
+<h2>13e.</h2>
+<div class="gmail-box">
+  <div class="gmail-header">ALL INBOXES</div>
+  <div class="mail-row">
+    <img src="mbg2.jpg" alt="Chewy">
+    <div class="mail-content">
+      <div class="mail-top">
+        <span class="mail-sender">Chewy Promotions</span>
+        <span class="mail-time">4:58 PM</span>
+      </div>
+      <p class="mail-subject">Biggest sales of the year!</p>
+      <p class="mail-preview">Hey there! We're writing to tell you about our...</p>
+    </div>
+  </div>
+  <div class="mail-row">
+    <img src="mbg2.jpg" alt="Best Buy">
+    <div class="mail-content">
+      <div class="mail-top">
+        <span class="mail-sender">Best Buy</span>
+        <span class="mail-time">12:32 PM</span>
+      </div>
+      <p class="mail-subject">Your Best Buy eReceipt</p>
+      <p class="mail-preview">Thank you for shopping at Best Buy, here is...</p>
+    </div>
+  </div>
+  <div class="mail-row">
+    <img src="mbg2.jpg" alt="Netflix">
+    <div class="mail-content">
+      <div class="mail-top">
+        <span class="mail-sender">Netflix</span>
+        <span class="mail-time">9:00 AM</span>
+      </div>
+      <p class="mail-subject">Here's what's coming soon to Netflix</p>
+      <p class="mail-preview">Brand new movies and shows, old favorites...</p>
+    </div>
+  </div>
+</div>
+
+<h2>13f, 13g.</h2>
+<div class="tweet-card">
+  <div class="tweet-top">
+    <img src="mbg2.jpg" alt="profile">
+    <div class="tweet-info">
+      <div><span class="name">supersimple.dev</span> <span class="handle">@SuperSimpleDev</span></div>
+      <p class="tweet-text">What is backend web development? A complete overview. New video is up!</p>
+    </div>
+  </div>
+  <div class="link-preview">
+    <div class="thumb"></div>
+    <div class="info">
+      <div class="domain">youtube.com</div>
+      <div class="title">Backend web development - a complete overview (2021)</div>
+    </div>
+  </div>
+</div>
+
+</body>
+</html>

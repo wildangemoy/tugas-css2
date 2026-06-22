@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<title>Lesson 12 - Challenge Exercises</title>
+<style>
+  body { font-family: Arial, sans-serif; padding: 30px; background: #fff; }
+  h2 { margin-top: 50px; border-bottom: 2px solid #333; padding-bottom: 5px; }
+
+  /* 12e */
+  .nav-list {
+    border: 1px solid #ddd;
+    max-width: 280px;
+  }
+  .nav-item {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 14px 16px;
+    border-bottom: 1px solid #eee;
+  }
+  .nav-item:last-child { border-bottom: none; }
+  .badge {
+    background: rgb(66, 103, 178);
+    color: white;
+    font-size: 12px;
+    font-weight: bold;
+    border-radius: 50%;
+    width: 22px;
+    height: 22px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+
+  /* 12f */
+  .navbar-purple {
+    display: flex;
+    align-items: center;
+    background: rgb(121, 82, 179);
+    border-radius: 24px;
+    max-width: 500px;
+    padding: 8px 8px 8px 20px;
+  }
+  .navbar-purple .home { color: white; font-weight: bold; margin-right: 16px; }
+  .navbar-purple input {
+    flex: 1;
+    border: none;
+    border-radius: 16px;
+    padding: 8px 16px;
+    outline: none;
+  }
+  .navbar-purple .download {
+    background: transparent;
+    border: 1px solid white;
+    color: white;
+    border-radius: 16px;
+    padding: 8px 16px;
+    margin-left: 12px;
+  }
+
+  /* 12g */
+  .friend-list {
+    border: 1px solid #ddd;
+    max-width: 320px;
+    padding: 12px;
+  }
+  .friend-row {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding: 10px 0;
+  }
+  .friend-row img { width: 48px; height: 48px; border-radius: 50%; object-fit: cover; }
+  .friend-row .info { flex: 1; }
+  .friend-row .name { font-weight: bold; font-size: 14px; margin: 0; }
+  .friend-row .sub { color: gray; font-size: 12px; margin: 0; }
+  .friend-row button {
+    background: rgb(66, 103, 178);
+    color: white;
+    border: none;
+    border-radius: 4px;
+    padding: 6px 16px;
+  }
+</style>
+</head>
+<body>
+
+<h2>12e.</h2>
+<div class="nav-list">
+  <div class="nav-item">Home <span class="badge">14</span></div>
+  <div class="nav-item">Notifications <span class="badge">3</span></div>
+  <div class="nav-item">Messages <span class="badge">5</span></div>
+</div>
+
+<h2>12f.</h2>
+<div class="navbar-purple">
+  <span class="home">Home</span>
+  <input type="text" placeholder="Search">
+  <button class="download">Download</button>
+</div>
+
+<h2>12g.</h2>
+<div class="friend-list">
+  <div class="friend-row">
+    <img src="Tidak.jpg" alt="oliver">
+    <div class="info">
+      <p class="name">oliver</p>
+      <p class="sub">the cat<br>Popular</p>
+    </div>
+    <button>Follow</button>
+  </div>
+  <div class="friend-row">
+    <img src="Tidak.jpg" alt="Mimi">
+    <div class="info">
+      <p class="name">Mimi</p>
+      <p class="sub">Sleepy Cat<br>Popular</p>
+    </div>
+    <button>Follow</button>
+  </div>
+  <div class="friend-row">
+    <img src="Tidak.jpg" alt="Rex">
+    <div class="info">
+      <p class="name">Rex</p>
+      <p class="sub">Happy Bulldog<br>Popular</p>
+    </div>
+    <button>Follow</button>
+  </div>
+</div>
+
+</body>
+</html>

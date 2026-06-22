@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<title>Lesson 9 - The div Element</title>
+<style>
+  body { font-family: Arial, sans-serif; padding: 30px; background: #fff; }
+  h2 { margin-top: 50px; border-bottom: 2px solid #333; padding-bottom: 5px; }
+  .row { display: flex; gap: 40px; flex-wrap: wrap; align-items: flex-start; }
+
+  /* 9a */
+  .red-square { width: 80px; height: 80px; background: red; }
+
+  /* 9b */
+  .green-circle { width: 80px; height: 80px; background: green; border-radius: 50%; }
+
+  /* 9c */
+  .Slay-box {
+    border: 1px solid #ddd;
+    padding: 16px;
+    max-width: 300px;
+  }
+  .Slay-box p { margin: 0 0 10px 0; font-size: 14px; }
+  .Slay-box button {
+    padding: 6px 14px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    background: white;
+    margin-right: 6px;
+  }
+
+  /* 9d */
+  .ytm-box {
+    background: black;
+    color: white;
+    padding: 16px;
+    max-width: 350px;
+    border-radius: 8px;
+  }
+  .ytm-box p:first-child { font-weight: bold; margin: 0 0 4px 0; }
+  .ytm-box p:last-child { color: #aaa; font-size: 13px; margin: 0; }
+
+  /* 9e */
+  .twitter-box {
+    border: none;
+    border-radius: 30px;
+    padding: 10px 16px;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    max-width: 400px;
+    box-shadow: 0 1px 6px rgba(0,0,0,0.2);
+  }
+  .twitter-box img {
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    object-fit: cover;
+  }
+  .twitter-box input {
+    flex: 1;
+    border: none;
+    outline: none;
+    font-size: 15px;
+  }
+  .twitter-box button {
+    background: rgb(29, 161, 242);
+    color: white;
+    border: none;
+    border-radius: 16px;
+    padding: 8px 18px;
+    font-weight: bold;
+  }
+
+  /* 9f */
+  .friend-card {
+    border: 1px solid #ddd;
+    width: 160px;
+    text-align: left;
+  }
+  .friend-card img { width: 100%; height: 140px; object-fit: cover; display: block; }
+  .friend-card .info { padding: 10px; }
+  .friend-card .name { font-weight: bold; font-size: 14px; margin: 0; }
+  .friend-card .mutual { color: gray; font-size: 12px; margin: 2px 0 8px 0; }
+  .friend-card button {
+    width: 100%;
+    background: rgb(66, 103, 178);
+    color: white;
+    border: none;
+    border-radius: 4px;
+    padding: 6px;
+    box-sizing: border-box;
+  }
+
+  /* 9g */
+  .friend-card-inline {
+    display: inline-block;
+    vertical-align: top;
+    margin-right: 12px;
+  }
+
+  /* 9h */
+  .google-search-box {
+    border: 1px solid #ddd;
+    padding: 40px;
+    text-align: center;
+  }
+  .google-search-box img { width: 220px; margin-bottom: 24px; }
+  .google-search-input {
+    width: 500px;
+    padding: 12px 20px;
+    border: 1px solid #ccc;
+    border-radius: 24px;
+    box-shadow: 0 1px 6px rgba(0,0,0,0.2);
+    font-size: 15px;
+    margin-bottom: 16px;
+  }
+  .google-buttons button {
+    background: #f2f2f2;
+    border: 1px solid #f2f2f2;
+    border-radius: 4px;
+    padding: 10px 16px;
+    margin: 0 4px;
+    font-size: 13px;
+  }
+</style>
+</head>
+<body>
+
+<h2>9a.</h2>
+<div class="red-square"></div>
+
+<h2>9b.</h2>
+<div class="green-circle"></div>
+
+<h2>9c.</h2>
+<div class="satisfy-box">
+  <p>Satisfied with our service?</p>
+  <button>Yes</button>
+  <button>No</button>
+</div>
+
+<h2>9d.</h2>
+<div class="ytm-box">
+  <p>Install YouTube Music</p>
+  <p>Add YouTube Music to your desktop for quick and easy access</p>
+</div>
+
+<h2>9e.</h2>
+<div class="twitter-box">
+  <img src="koceng.jpg" alt="profile">
+  <input type="text" placeholder="What's happening?">
+  <button>Tweet</button>
+</div>
+
+<h2>9f/9g.</h2>
+<div class="row">
+  <div class="friend-card friend-card-inline">
+    <img src="koceng.jpg" alt="Oliver">
+    <div class="info">
+      <p class="name">Oliver</p>
+      <p class="mutual">2 mutual friends</p>
+      <button>Add Friend</button>
+    </div>
+  </div>
+  <div class="friend-card friend-card-inline">
+    <img src="koceng.jpg" alt="Mimi">
+    <div class="info">
+      <p class="name">Mimi</p>
+      <p class="mutual">3 mutual friends</p>
+      <button>Add Friend</button>
+    </div>
+  </div>
+  <div class="friend-card friend-card-inline">
+    <img src="koceng.jpg" alt="Rex">
+    <div class="info">
+      <p class="name">Rex</p>
+      <p class="mutual">4 mutual friends</p>
+      <button>Add Friend</button>
+    </div>
+  </div>
+</div>
+
+<h2>9h.</h2>
+<div class="google-search-box">
+  <div><img src="https://upload.wikimedia.org/wikipedia/commons/2/2f/Google_2015_logo.svg" alt="Google logo"></div>
+  <div><input class="google-search-input" type="text" placeholder="Search Google or type a URL"></div>
+  <div class="google-buttons">
+    <button>Google Search</button>
+    <button>I'm Feeling Lucky</button>
+  </div>
+</div>
+
+</body>
+</html>

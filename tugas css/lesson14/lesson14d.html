@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Lesson 14</title>
+    <style>
+      body {
+        font-family: Arial, sans-serif;
+        margin: 0;
+        height: 3000px;
+      }
+      .section {
+        padding: 30px;
+      }
+
+      /* 14d modal */
+      .modal-overlay {
+        position: fixed;
+        top: 0;
+        left: 0;
+        right: 0;
+        bottom: 0;
+        background: rgba(0, 0, 0, 0.8);
+        display: none;
+        align-items: center;
+        justify-content: center;
+      }
+      .modal-overlay.show {
+        display: flex;
+      }
+      .modal-box {
+        background: white;
+        padding: 24px 30px;
+        border-radius: 8px;
+        max-width: 320px;
+      }
+      .modal-box h3 {
+        margin: 0 0 8px 0;
+      }
+      .modal-box button {
+        margin-top: 16px;
+        padding: 8px 16px;
+        border: 1px solid #ccc;
+        border-radius: 4px;
+        background: white;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="section">
+      <h2>14d.</h2>
+      <div class="modal-overlay show">
+        <div class="modal-box">
+          <h3>Modal Title</h3>
+          <p>This is a modal</p>
+          <button>Close</button>
+        </div>
+      </div>
+    </div>
+  </body>
+</html>
